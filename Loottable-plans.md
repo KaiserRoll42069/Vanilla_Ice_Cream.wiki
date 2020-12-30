@@ -71,10 +71,10 @@
 * 	End rod
 
 ## Salmon:
-* 	Slime (semi rare)
+* 	Slime (semi rare) DONE
 
 ## Cod:
-* 	Slime (semi rare)
+* 	Slime (semi rare) DONE
 
 ## Bat:
 * 	Leather DONE 35% chance
