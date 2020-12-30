@@ -29,9 +29,8 @@
 * Blackstone
 
 ## Strays:
-
-	Add a snowball drop
-	Frost walker (RARE)
+* Snowball drop
+* Frost walker (RARE)
 
 ## Wandering trader (trades):
 * 	Add music disc trades
